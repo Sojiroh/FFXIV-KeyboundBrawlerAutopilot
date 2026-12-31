@@ -5,8 +5,9 @@ namespace AutoKeyboundBrawler.Core.Changelog;
 
 internal static class ChangelogData
 {
-    public static readonly ChangelogEntry[] Entries = new ChangelogEntry[15]
+    public static readonly ChangelogEntry[] Entries = new ChangelogEntry[16]
     {
+        new ChangelogEntry("1.6.0.0", "2026-12-31", L.Changelog.Release1600),
         new ChangelogEntry("1.5.2.0", "2026-10-28", L.Changelog.Release1520),
         new ChangelogEntry("1.5.1.0", "2026-10-28", L.Changelog.Release1510),
         new ChangelogEntry("1.5.0.0", "2026-10-28", L.Changelog.Release1500),

@@ -265,7 +265,7 @@ internal static class L
 
         public static readonly LocString WalkToRegistrar = new LocString("settings.walkToRegistrar", "Walk to the registrar");
 
-        public static readonly LocString WalkToRegistrarHelp = new LocString("settings.walkToRegistrarHelp", "Walks to the registrar with vnavmesh when you stand more than 3 yalms away. When off, or without vnavmesh, auto queue waits for you to move closer.");
+        public static readonly LocString WalkToRegistrarHelp = new LocString("settings.walkToRegistrarHelp", "Walks to the registrar with MappingTheRealm when you stand more than 3 yalms away. When off, or without MappingTheRealm, auto queue waits for you to move closer.");
 
         public static readonly LocString StopAfterMatches = new LocString("settings.stopAfterMatches", "Stop after");
 
@@ -302,7 +302,7 @@ internal static class L
 
         public static readonly LocString FindingRegistrar = new LocString("queue.status.findingRegistrar", "Go to the registrar at Keybound Square.");
 
-        public static readonly LocString WaitingForNavmesh = new LocString("queue.status.waitingForNavmesh", "Waiting for vnavmesh to load the area.");
+        public static readonly LocString WaitingForNavmesh = new LocString("queue.status.waitingForNavmesh", "Waiting for MappingTheRealm to load the area.");
 
         public static readonly LocString Walking = new LocString("queue.status.walking", "Walking to the registrar.");
 
@@ -442,6 +442,11 @@ internal static class L
         public static readonly LocString New = new LocString("changelog.new", "New");
 
         public static readonly LocPlural Changes = new LocPlural("changelog.changes", "{0} change", "{0} changes");
+
+        public static readonly LocString[] Release1600 = new LocString[1]
+        {
+            new LocString("changelog.r1600.1", "Walking to the registrar now uses MappingTheRealm, which replaces the discontinued vnavmesh. Install MappingTheRealm to keep auto queue walking; vnavmesh is no longer used")
+        };
 
         public static readonly LocString[] Release1520 = new LocString[7]
         {

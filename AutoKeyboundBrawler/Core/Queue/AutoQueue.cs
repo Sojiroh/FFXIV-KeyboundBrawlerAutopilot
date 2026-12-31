@@ -519,9 +519,9 @@ internal sealed class AutoQueue
         }
         Acted();
         pathRequests++;
-        if (!navmesh.PathfindAndMoveTo(Registrar.Position(registrar)))
+        if (!navmesh.MoveTo(Registrar.Position(registrar)))
         {
-            RunLog.Warning(string.Create(CultureInfo.InvariantCulture, $"vnavmesh found no path to the registrar, {distance:0.0} yalms away."));
+            RunLog.Warning(string.Create(CultureInfo.InvariantCulture, $"MappingTheRealm could not start a walk to the registrar, {distance:0.0} yalms away."));
             Enter(QueueStep.MoveCloser);
             return;
         }
@@ -536,7 +536,7 @@ internal sealed class AutoQueue
         Enter(QueueStep.Walking);
         if (now - walkStartedAt > WalkTimeoutMs)
         {
-            RunLog.Warning("Walking to the registrar is taking too long; asking vnavmesh for a new path.");
+            RunLog.Warning("Walking to the registrar is taking too long; asking MappingTheRealm for a new path.");
             StopOwnPath();
             return;
         }
