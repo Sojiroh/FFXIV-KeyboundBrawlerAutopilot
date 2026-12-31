@@ -41,6 +41,7 @@ body:
       label: Plugin version
       description: Shown in `/xlplugins` next to "Keybound Brawler Autopilot".
       options:
+        - 1.6.0.0
         - 1.5.2.0
         - Older / not sure
     validations:
